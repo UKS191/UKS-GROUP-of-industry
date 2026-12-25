@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <meta name="application-name" content="UKS GROUP" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="UKS GROUP" />
+    <meta name="description" content="UKS GROUP — বিশ্বস্ত অনলাইন কেনাকাটা ও ওয়েবসাইট।" />
+    <title>UKS GROUP — বিশ্বস্ত কেনাকাটা</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312372a'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3EUKS%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>অর্ডার করুন: <b>+৮৮ ০১৭০০-০০০০০০</b></span>
+        <span>সারা বাংলাদেশে ডেলিভারি</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="মেনু">
+          <span></span><span></span><span></span>
+        </button>
+        <form class="search" id="searchForm">
+          <select id="categorySelect" aria-label="ক্যাটাগরি">
+            <option value="all">সব ক্যাটাগরি</option>
+            <option value="fashion">ফ্যাশন</option>
+            <option value="electronics">ইলেকট্রনিক্স</option>
+            <option value="home">হোম & লাইভিং</option>
+            <option value="beauty">বিউটি</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="পণ্য খুঁজুন..." />
+          <button type="submit" aria-label="সার্চ">⌕</button>
+        </form>
+        <div class="header-actions">
+          <button class="install-app" id="installApp" hidden>অ্যাপ ইনস্টল</button>
+          <button class="account-btn" id="accountBtn" aria-label="অ্যাকাউন্ট">
+            <span class="action-icon">♙</span>
+            <span><small>স্বাগতম</small><b>অ্যাকাউন্ট</b></span>
+          </button>
+          <button class="cart-btn" id="cartBtn" aria-label="কার্ট">
+            <span class="action-icon">♧</span>
+            <span class="cart-count" id="cartCount">0</span>
+            <span><small>আপনার</small><b>কার্ট</b></span>
+          </button>
+        </div>
+        <a class="brand" href="#" aria-label="UKS GROUP">
+          <img class="brand-logo" src="assets/uks-logo.svg" alt="UKS GROUP" />
+        </a>
+      </div>
+      <nav class="nav" id="nav">
+        <div class="container nav-inner">
+          <button class="category-menu" id="categoryMenu">☷&nbsp; সব ক্যাটাগরি <span>⌄</span></button>
+          <a class="active" href="#hero">হোম</a>
+          <a href="#products">পণ্যসমূহ</a>
+          <a href="#offers">স্পেশাল অফার</a>
+          <a href="#new">নতুন কালেকশন</a>
+          <a href="#footer">যোগাযোগ</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">UKS GROUP</span>
+            <h1>ইসলামি মানবকল্যাণ<br /><em>ও সুসংবদ্ধ সমাজ</em></h1>
+            <p>এই ওয়েবসাইটটি মুসলমান উম্মার মঙ্গল এর জন্য তৈরি হয়েছে। কোরআন হলো পূর্ণাঙ্গ জীবন গ্রন্থ এবং এটি একটি জীবন ব্যবস্থা সংবিধান। আমরা সকলে মিলেই একটি এমন দল তৈরি করব যারা অসৎ কাজে নিষেধ করবে এবং সৎ কাজের আদেশ করবে।</p>
+            <div class="hero-trust">
+              <div><strong>১০০%</strong><span>অরিজিনাল পণ্য</span></div>
+              <div><strong>২৪ ঘন্টা</strong><span>গ্রাহক সাপোর্ট</span></div>
+            </div>
+          </div>
+          <div class="hero-image" aria-label="নতুন ফ্যাশন কালেকশন">
+            <div class="hero-blob"></div>
+            <img src="assets/hero-person.jpg" alt="UKS মুসলমান মানবকল্যাণ" />
+            <div class="discount-badge"><strong>৩০%</strong><span>ছাড়</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container feature-grid">
+          <div class="feature"><span class="feature-icon">🚚</span><div><strong>ফ্রি ডেলিভারি</strong><small>১৫০০ টাকার বেশি হলে</small></div></div>
+          <div class="feature"><span class="feature-icon">↺</span><div><strong>সহজ রিটার্ন</strong><small>৭ দিনের মধ্যে রিটার্ন</small></div></div>
+          <div class="feature"><span class="feature-icon">♢</span><div><strong>নিরাপদ পেমেন্ট</strong><small>১০০% সুরক্ষিত লেনদেন</small></div></div>
+          <div class="feature"><span class="feature-icon">☏</span><div><strong>২৪/৭ সাপোর্ট</strong><small>যেকোনো সময় সহায়তা</small></div></div>
+        </div>
+      </section>
+
+      <section class="section" id="offers">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="mini-label">বেস্ট ডিলস</span><h2>জনপ্রিয় পণ্য</h2></div>
+            <a href="#products">সব পণ্য দেখুন <span>→</span></a>
+          </div>
+          <div class="category-cards">
+            <button class="category-card category-card-wide" data-category="fashion">
+              <div><span>নিউ অ্যারাইভাল</span><h3>ফ্যাশন ও ফ্র্যাগ্রেন্স</h3><b>শুরু ৮৯৯৳ থেকে</b></div>
+              <img src="assets/fashion.svg" alt="ফ্যাশন" />
+            </button>
+            <button class="category-card" data-category="electronics">
+              <div><span>স্মার্ট চয়েস</span><h3>ইলেকট্রনিক্স</h3><b>২০% পর্যন্ত ছাড়</b></div>
+              <img src="assets/electronics.svg" alt="ইলেকট্রনিক্স" />
+            </button>
+            <button class="category-card" data-category="home">
+              <div><span>আপনার বাসায়</span><h3>হোম ডেকোর</h3><b>নতুন কালেকশন</b></div>
+              <img src="assets/home.svg" alt="হোম ডেকোর" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="mini-label">আমাদের সংগ্রহ</span><h2>সেরা পণ্য</h2></div>
+            <div class="filter-tabs" id="filterTabs">
+              <button class="active" data-filter="all">সব</button>
+              <button data-filter="fashion">ফ্যাশন</button>
+              <button data-filter="electronics">ইলেকট্রনিক্স</button>
+              <button data-filter="home">হোম</button>
+              <button data-filter="beauty">বিউটি</button>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="load-more-wrap"><button class="outline-btn" id="loadMore">আরও পণ্য দেখুন</button></div>
+        </div>
+      </section>
+
+      <section class="promo" id="new">
+        <div class="container promo-inner">
+          <div class="promo-copy">
+            <span class="mini-label">সীমিত সময়ের অফার</span>
+            <h2>স্মার্ট টেক নাউ,<br />স্মার্টার প্রাইস!</h2>
+            <p>নির্বাচিত গ্যাজেটে পাচ্ছেন বিশেষ ছাড়</p>
+            <div class="countdown" id="countdown">
+              <div><strong>02</strong><span>দিন</span></div>
+              <div><strong>14</strong><span>ঘন্টা</span></div>
+              <div><strong>36</strong><span>মিনিট</span></div>
+              <div><strong>48</strong><span>সেকেন্ড</span></div>
+            </div>
+            <a class="primary-btn" href="#products">অফার দেখুন <span>→</span></a>
+          </div>
+          <img src="assets/electronics.svg" alt="স্মার্ট ওয়াচ" />
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#"><img class="brand-logo footer-logo" src="assets/uks-logo.svg" alt="UKS GROUP" /></a>
+          <p>আপনার বিশ্বস্ত অনলাইন শপিং পার্টনার। মানসম্পন্ন পণ্য, বিশ্বাসযোগ্য সেবা।</p>
+          <div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">in</a><a href="#">▶</a></div>
+        </div>
+        <div><h4>দ্রুত লিংক</h4><a href="#hero">হোম</a><a href="#products">পণ্যসমূহ</a><a href="#offers">অফার</a><a href="#footer">যোগাযোগ</a></div>
+        <div class="thumbnail-area"><h4>UKS THUMBNAIL</h4><img src="assets/uks-thumbnail.svg" alt="UKS Media Thumbnail" /></div>
+        <div class="newsletter"><h4>নিউজলেটার</h4><p>নতুন অফার ও কালেকশন সম্পর্কে জানতে সাবস্ক্রাইব করুন।</p><form id="newsletterForm"><input type="email" required placeholder="আপনার ইমেইল" /><button type="submit">→</button></form></div>
+      </div>
+      <div class="container footer-bottom"><span>© ২০২৬ UKS GROUP। সর্বস্বত্ব সংরক্ষিত।</span><div class="payments"><b>VISA</b><b>MC</b><b>bKash</b><b>Nagad</b></div></div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="শপিং কার্ট">
+      <div class="drawer-head"><h3>আপনার কার্ট <span id="drawerCount">(0)</span></h3><button id="closeCart" aria-label="বন্ধ করুন">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter">
+        <div class="subtotal"><span>সাবটোটাল</span><strong id="cartTotal">০৳</strong></div>
+        <button class="checkout-btn" id="checkoutBtn">চেকআউট করুন</button>
+        <button class="continue-btn" id="continueBtn">কেনাকাটা চালিয়ে যান</button>
+      </div>
+    </aside>
+
+    <div class="modal" id="checkoutModal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button>
+      <h2>অর্ডার করুন</h2>
+      <form id="checkoutForm">
+        <label>পুরো নাম<input name="name" required placeholder="আপনার নাম" /></label>
+        <label>মোবাইল নম্বর<input name="phone" required pattern="[0-9+ -]{11,15}" placeholder="01700000000" /></label>
+        <label>ডেলিভারি ঠিকানা<textarea name="address" required placeholder="গ্রাম/রাস্তা, এলাকা, জেলা"></textarea></label>
+        <label>পেমেন্ট মেথড
+          <select name="payment"><option>ক্যাশ অন ডেলিভারি</option><option>বিকাশ</option><option>নগদ</option><option>কার্ড পেমেন্ট</option></select>
+        </label>
+        <div class="payment-info" id="paymentInfo">
+          বিকাশ / নগদ সেন্ড মানি: <strong>01794977927</strong>
+        </div>
+        <label>লেনদেন আইডি (বিকাশ / নগদ হলে)<input name="transaction" placeholder="যেমন: TX123456789" /></label>
+        <button class="checkout-btn" type="submit">অর্ডার কনফার্ম করুন — <span id="checkoutTotal">০৳</span></button>
+      </form>
+    </div>
+
+    <div class="modal product-modal" id="productModal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="productModalClose" aria-label="বন্ধ করুন">×</button>
+      <div id="productDetail"></div>
+    </div>
+
+
+    <div class="toast" id="toast">পণ্যটি কার্টে যোগ হয়েছে</div>
+    <script src="app.js"></script>
+  </body>
+</html>

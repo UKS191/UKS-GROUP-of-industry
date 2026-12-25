@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" role="img" aria-label="UKS GROUP">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff47a"/>
+      <stop offset=".45" stop-color="#e5b900"/>
+      <stop offset=".7" stop-color="#fff36a"/>
+      <stop offset="1" stop-color="#8d6800"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dfff3a"/>
+      <stop offset=".5" stop-color="#69b900"/>
+      <stop offset="1" stop-color="#1a5f11"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#78eaff"/>
+      <stop offset=".5" stop-color="#1684d8"/>
+      <stop offset="1" stop-color="#062d91"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#000" flood-opacity=".7"/>
+    </filter>
+  </defs>
+  <rect width="360" height="140" rx="8" fill="#09172d"/>
+  <path d="M55 18C95-2 170 1 224 31c25 14 40 31 48 49-42-30-78-44-127-43-45 1-76 10-107 28 2-17 8-34 17-47z" fill="none" stroke="url(#green)" stroke-width="10" stroke-linecap="round"/>
+  <g filter="url(#shadow)" font-family="Arial Black, Impact, sans-serif" font-size="72" font-weight="900" font-style="italic" stroke="#f4d96a" stroke-width="2" paint-order="stroke fill">
+    <text x="18" y="101" fill="url(#gold)">U</text>
+    <text x="101" y="101" fill="url(#gold)">K</text>
+    <text x="198" y="101" fill="url(#blue)">S</text>
+  </g>
+  <path d="M95 18C132 4 186 7 229 31" fill="none" stroke="#f5e66d" stroke-width="5" stroke-linecap="round"/>
+  <text x="180" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="12" fill="url(#green)">GROUP</text>
+  <path d="M36 112h52M272 112h52" stroke="url(#blue)" stroke-width="3"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071a35"/>
+      <stop offset=".55" stop-color="#123a66"/>
+      <stop offset="1" stop-color="#0e5b55"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0a1"/>
+      <stop offset=".5" stop-color="#d9aa24"/>
+      <stop offset="1" stop-color="#7e5804"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#night)"/>
+  <circle cx="400" cy="225" r="190" fill="#09172d" stroke="url(#gold)" stroke-width="10"/>
+  <circle cx="400" cy="230" r="145" fill="#174b3b" stroke="#65a2b7" stroke-width="3"/>
+  <path d="M355 105c18-22 43-33 72-33 31 0 58 13 78 37-29-13-54-17-78-17-26 0-50 4-72 13z" fill="#e6cf78"/>
+  <path d="M400 72c-10 15-14 29-14 43 0 27 15 47 14 70-1-23-16-43-16-70 0-14 6-29 16-43z" fill="#f4d9a0"/>
+  <ellipse cx="400" cy="245" rx="82" ry="112" fill="#102f4e"/>
+  <rect x="319" y="225" width="162" height="102" rx="12" fill="#1e5e9a"/>
+  <path d="M319 250h162M319 277h162M319 304h162" stroke="#d8c178" stroke-width="3"/>
+  <path d="M400 225v102" stroke="#d8c178" stroke-width="4"/>
+  <path d="M290 385l110-38 110 38-110 38z" fill="#d9aa24" stroke="#fff0a1" stroke-width="4"/>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="92" font-weight="800" fill="url(#gold)" stroke="#fff5c4" stroke-width="1">UKS</text>
+  <text x="400" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="12" fill="#f1ca4b">MEDIA</text>
+  <text x="400" y="426" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#dbece8">Learn • Grow • Build Together</text>
+  <g fill="#e3bd43">
+    <circle cx="145" cy="145" r="4"/><circle cx="650" cy="100" r="5"/><circle cx="180" cy="280" r="3"/><circle cx="625" cy="310" r="4"/>
+  </g>
+</svg>
